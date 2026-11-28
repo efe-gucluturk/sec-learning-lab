@@ -96,7 +96,7 @@
     "folder": "day04/noon_codec_cli",
     "title": "Base64/Hex/URL Encoder-Decoder CLI",
     "summary": "Encode and decode text as Base64, hex or URL-encoded strings from the command line.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 12,
