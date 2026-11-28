@@ -87,7 +87,7 @@
     "folder": "day04/morning_permission_auditor",
     "title": "Linux File Permission & SUID Auditor",
     "summary": "Walk a directory and flag world-writable files and SUID/SGID binaries.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 11,
