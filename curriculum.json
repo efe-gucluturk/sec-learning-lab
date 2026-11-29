@@ -105,7 +105,7 @@
     "folder": "day04/evening_tls_expiry",
     "title": "TLS Certificate Expiry Checker",
     "summary": "Connect to a host over TLS and report how many days remain on its certificate.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 13,

@@ -45,7 +45,7 @@ pytest day01/morning_subnet_calculator
 | 9 | 3 | Evening | `day03/evening_dns_lookup` | DNS Record Lookup Tool | Completed |
 | 10 | 4 | Morning | `day04/morning_permission_auditor` | Linux File Permission & SUID Auditor | Completed |
 | 11 | 4 | Noon | `day04/noon_codec_cli` | Base64/Hex/URL Encoder-Decoder CLI | Completed |
-| 12 | 4 | Evening | `day04/evening_tls_expiry` | TLS Certificate Expiry Checker | Pending |
+| 12 | 4 | Evening | `day04/evening_tls_expiry` | TLS Certificate Expiry Checker | Completed |
 | 13 | 5 | Morning | `day05/morning_ipv4_unpacker` | Raw IPv4 Header Bitwise Unpacker | Pending |
 | 14 | 5 | Noon | `day05/noon_config_scanner` | Config & .env Keyword Scanner | Pending |
 | 15 | 5 | Evening | `day05/evening_cookie_auditor` | HTTP Cookie Security Flag Checker | Pending |
