@@ -123,7 +123,7 @@
     "folder": "day05/noon_config_scanner",
     "title": "Config & .env Keyword Scanner",
     "summary": "Scan config files for keys like password, secret and token that may hold credentials.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 15,
