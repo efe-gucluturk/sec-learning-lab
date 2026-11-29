@@ -114,7 +114,7 @@
     "folder": "day05/morning_ipv4_unpacker",
     "title": "Raw IPv4 Header Bitwise Unpacker",
     "summary": "Parse the fields of a raw 20-byte IPv4 header using struct and bit operations.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 14,
