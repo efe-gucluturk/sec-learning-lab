@@ -49,7 +49,7 @@ pytest day01/morning_subnet_calculator
 | 13 | 5 | Morning | `day05/morning_ipv4_unpacker` | Raw IPv4 Header Bitwise Unpacker | Completed |
 | 14 | 5 | Noon | `day05/noon_config_scanner` | Config & .env Keyword Scanner | Completed |
 | 15 | 5 | Evening | `day05/evening_cookie_auditor` | HTTP Cookie Security Flag Checker | Completed |
-| 16 | 6 | Morning | `day06/morning_mac_lookup` | MAC Address & Vendor Prefix Lookup | Pending |
+| 16 | 6 | Morning | `day06/morning_mac_lookup` | MAC Address & Vendor Prefix Lookup | Completed |
 | 17 | 6 | Noon | `day06/noon_dir_scanner_sim` | Local Directory Wordlist Simulator | Pending |
 | 18 | 6 | Evening | `day06/evening_json_log_filter` | JSON Log Filter & Anomaly Counter | Pending |
 | 19 | 7 | Morning | `day07/morning_whois_parser` | WHOIS & Domain Age Parser | Pending |

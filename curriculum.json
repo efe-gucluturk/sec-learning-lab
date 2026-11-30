@@ -141,7 +141,7 @@
     "folder": "day06/morning_mac_lookup",
     "title": "MAC Address & Vendor Prefix Lookup",
     "summary": "Validate a MAC address and look up its vendor prefix in a small local table.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 17,
