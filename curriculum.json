@@ -150,7 +150,7 @@
     "folder": "day06/noon_dir_scanner_sim",
     "title": "Local Directory Wordlist Simulator",
     "summary": "Simulate directory discovery by checking a wordlist against a local folder tree.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 18,
