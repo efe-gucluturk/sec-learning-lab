@@ -132,7 +132,7 @@
     "folder": "day05/evening_cookie_auditor",
     "title": "HTTP Cookie Security Flag Checker",
     "summary": "Check Set-Cookie headers for Secure, HttpOnly and SameSite flags.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 16,
