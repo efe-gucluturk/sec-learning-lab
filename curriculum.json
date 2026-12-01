@@ -159,7 +159,7 @@
     "folder": "day06/evening_json_log_filter",
     "title": "JSON Log Filter & Anomaly Counter",
     "summary": "Filter JSON-lines logs by field and count unusual events per source.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 19,
