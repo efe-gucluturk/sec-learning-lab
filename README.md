@@ -52,6 +52,6 @@ pytest day01/morning_subnet_calculator
 | 16 | 6 | Morning | `day06/morning_mac_lookup` | MAC Address & Vendor Prefix Lookup | Completed |
 | 17 | 6 | Noon | `day06/noon_dir_scanner_sim` | Local Directory Wordlist Simulator | Completed |
 | 18 | 6 | Evening | `day06/evening_json_log_filter` | JSON Log Filter & Anomaly Counter | Completed |
-| 19 | 7 | Morning | `day07/morning_whois_parser` | WHOIS & Domain Age Parser | Pending |
+| 19 | 7 | Morning | `day07/morning_whois_parser` | WHOIS & Domain Age Parser | Completed |
 | 20 | 7 | Noon | `day07/noon_sqli_xss_detector` | Basic SQLi & XSS Pattern Detector | Pending |
 | 21 | 7 | Evening | `day07/evening_week1_toolkit` | Week-1 Mini Security Toolkit Menu | Pending |

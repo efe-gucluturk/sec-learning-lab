@@ -168,7 +168,7 @@
     "folder": "day07/morning_whois_parser",
     "title": "WHOIS & Domain Age Parser",
     "summary": "Parse raw WHOIS text for registrar and dates and compute the domain's age.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 20,
