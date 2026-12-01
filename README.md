@@ -54,4 +54,4 @@ pytest day01/morning_subnet_calculator
 | 18 | 6 | Evening | `day06/evening_json_log_filter` | JSON Log Filter & Anomaly Counter | Completed |
 | 19 | 7 | Morning | `day07/morning_whois_parser` | WHOIS & Domain Age Parser | Completed |
 | 20 | 7 | Noon | `day07/noon_sqli_xss_detector` | Basic SQLi & XSS Pattern Detector | Completed |
-| 21 | 7 | Evening | `day07/evening_week1_toolkit` | Week-1 Mini Security Toolkit Menu | Pending |
+| 21 | 7 | Evening | `day07/evening_week1_toolkit` | Week-1 Mini Security Toolkit Menu | Completed |
