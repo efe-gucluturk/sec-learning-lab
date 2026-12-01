@@ -177,7 +177,7 @@
     "folder": "day07/noon_sqli_xss_detector",
     "title": "Basic SQLi & XSS Pattern Detector",
     "summary": "Flag input strings that match simple SQL injection and XSS patterns.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 21,
