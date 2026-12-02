@@ -1,0 +1,212 @@
+[
+ {
+  "id": 1,
+  "category": "network",
+  "slug": "cidr-overlap-checker",
+  "title": "CIDR overlap checker",
+  "spec": "Given a list of CIDR blocks, report overlapping and nested ranges using the ipaddress module."
+ },
+ {
+  "id": 2,
+  "category": "network",
+  "slug": "port-banner-parser",
+  "title": "Service banner parser",
+  "spec": "Parse raw TCP banner strings (SSH, HTTP Server header, FTP, SMTP) into product and version. Offline, no sockets."
+ },
+ {
+  "id": 3,
+  "category": "log",
+  "slug": "ssh-bruteforce-detector",
+  "title": "SSH brute-force detector",
+  "spec": "Parse OpenSSH auth.log lines and flag source IPs with N failed logins inside a time window."
+ },
+ {
+  "id": 4,
+  "category": "log",
+  "slug": "apache-log-top-talkers",
+  "title": "Access log top talkers",
+  "spec": "Parse Apache/Nginx combined log lines and rank IPs, paths and status codes; flag 4xx/5xx spikes."
+ },
+ {
+  "id": 5,
+  "category": "web",
+  "slug": "security-header-auditor",
+  "title": "HTTP security header auditor",
+  "spec": "Given a dict of HTTP response headers, grade them (CSP, HSTS, X-Frame-Options, etc.) and list fixes."
+ },
+ {
+  "id": 6,
+  "category": "web",
+  "slug": "jwt-inspector",
+  "title": "JWT inspector",
+  "spec": "Decode JWT header and payload without verifying; flag alg=none, missing exp, long lifetime."
+ },
+ {
+  "id": 7,
+  "category": "crypto",
+  "slug": "password-strength-entropy",
+  "title": "Password entropy estimator",
+  "spec": "Estimate password entropy, detect common patterns and sequences, return a score and advice."
+ },
+ {
+  "id": 8,
+  "category": "crypto",
+  "slug": "hash-identifier",
+  "title": "Hash type identifier",
+  "spec": "Identify likely hash types (MD5, SHA1, SHA256, bcrypt, NTLM) from length and format."
+ },
+ {
+  "id": 9,
+  "category": "linux",
+  "slug": "suid-finder-parser",
+  "title": "SUID/SGID audit parser",
+  "spec": "Parse `find -perm` style listings and flag unusual SUID binaries against a known-safe allowlist."
+ },
+ {
+  "id": 10,
+  "category": "linux",
+  "slug": "sshd-config-auditor",
+  "title": "sshd_config auditor",
+  "spec": "Parse an sshd_config text and flag risky settings (PermitRootLogin, PasswordAuthentication, etc.)."
+ },
+ {
+  "id": 11,
+  "category": "recon",
+  "slug": "subdomain-wordlist-mutator",
+  "title": "Subdomain wordlist mutator",
+  "spec": "Generate permutations of a base word list (dev, stg, -1, numbers) for authorised recon."
+ },
+ {
+  "id": 12,
+  "category": "recon",
+  "slug": "dns-record-differ",
+  "title": "DNS record differ",
+  "spec": "Compare two snapshots of DNS records (dicts) and report added, removed and changed records."
+ },
+ {
+  "id": 13,
+  "category": "log",
+  "slug": "windows-event-4625-parser",
+  "title": "Windows 4625 parser",
+  "spec": "Parse exported Windows failed-logon (4625) events from CSV text and summarise by account and source."
+ },
+ {
+  "id": 14,
+  "category": "network",
+  "slug": "mac-oui-lookup",
+  "title": "MAC OUI lookup",
+  "spec": "Normalise MAC address formats and look up the vendor from a small built-in OUI table."
+ },
+ {
+  "id": 15,
+  "category": "web",
+  "slug": "url-defanger",
+  "title": "URL / IOC defanger",
+  "spec": "Defang and refang URLs, IPs and emails for safe sharing in reports."
+ },
+ {
+  "id": 16,
+  "category": "crypto",
+  "slug": "caesar-vigenere-breaker",
+  "title": "Classical cipher breaker",
+  "spec": "Break Caesar via frequency analysis and Vigenere with a known key length (Kasiski helper)."
+ },
+ {
+  "id": 17,
+  "category": "linux",
+  "slug": "cron-persistence-scanner",
+  "title": "Cron persistence scanner",
+  "spec": "Parse crontab text and flag suspicious entries (curl|sh, /tmp paths, base64, reverse shells)."
+ },
+ {
+  "id": 18,
+  "category": "log",
+  "slug": "sigma-lite-matcher",
+  "title": "Sigma-lite rule matcher",
+  "spec": "Match log event dicts against simple YAML-like rules expressed as Python dicts (field, op, value)."
+ },
+ {
+  "id": 19,
+  "category": "web",
+  "slug": "cookie-flag-checker",
+  "title": "Cookie flag checker",
+  "spec": "Parse Set-Cookie headers and flag missing Secure, HttpOnly, SameSite and over-long lifetimes."
+ },
+ {
+  "id": 20,
+  "category": "network",
+  "slug": "tcp-flag-decoder",
+  "title": "TCP flags decoder",
+  "spec": "Decode TCP flag bytes into names and detect scan types (NULL, FIN, Xmas) from flag combinations."
+ },
+ {
+  "id": 21,
+  "category": "crypto",
+  "slug": "base-encoding-detector",
+  "title": "Encoding detector/decoder",
+  "spec": "Detect and decode base64, base32, hex and URL-encoding layers, recursively with a depth cap."
+ },
+ {
+  "id": 22,
+  "category": "recon",
+  "slug": "robots-sitemap-extractor",
+  "title": "robots.txt analyser",
+  "spec": "Parse robots.txt text and list disallowed paths that may be interesting, plus sitemap URLs."
+ },
+ {
+  "id": 23,
+  "category": "linux",
+  "slug": "passwd-shadow-auditor",
+  "title": "passwd/shadow auditor",
+  "spec": "Audit passwd/shadow text for UID 0 duplicates, empty passwords and weak hash schemes."
+ },
+ {
+  "id": 24,
+  "category": "log",
+  "slug": "failed-login-timeline",
+  "title": "Failed-login timeline",
+  "spec": "Bucket timestamped events into per-minute counts and print an ASCII timeline."
+ },
+ {
+  "id": 25,
+  "category": "web",
+  "slug": "sqli-pattern-detector",
+  "title": "SQLi pattern detector",
+  "spec": "Flag SQL injection indicators in request parameter strings for defensive WAF-style logging."
+ },
+ {
+  "id": 26,
+  "category": "network",
+  "slug": "ip-reputation-offline",
+  "title": "Offline IP classifier",
+  "spec": "Classify IPs as private, loopback, link-local, multicast, CGNAT or public using ipaddress."
+ },
+ {
+  "id": 27,
+  "category": "crypto",
+  "slug": "hmac-signature-verifier",
+  "title": "HMAC signature verifier",
+  "spec": "Create and verify HMAC-SHA256 webhook signatures with constant-time comparison and replay window."
+ },
+ {
+  "id": 28,
+  "category": "recon",
+  "slug": "tech-fingerprint-headers",
+  "title": "Tech fingerprinter",
+  "spec": "Infer web technologies from response headers and HTML snippets using a small rule table."
+ },
+ {
+  "id": 29,
+  "category": "linux",
+  "slug": "systemd-unit-auditor",
+  "title": "systemd unit auditor",
+  "spec": "Parse unit file text and flag hardening gaps (no NoNewPrivileges, root user, writable paths)."
+ },
+ {
+  "id": 30,
+  "category": "log",
+  "slug": "ioc-extractor",
+  "title": "IOC extractor",
+  "spec": "Extract IPv4, domains, URLs, hashes and CVE ids from free text, deduplicated, with defang support."
+ }
+]

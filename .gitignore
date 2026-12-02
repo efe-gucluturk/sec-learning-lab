@@ -37,3 +37,7 @@ output/
 Recon-Karneler/
 *.dump
 .claude/settings.local.json
+
+# autogen runtime files
+autogen/state.json
+autogen/autogen.log
